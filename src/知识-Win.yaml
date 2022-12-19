@@ -78,7 +78,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-      - 接下来要该文件夹下新建一个 Python 文件(俗称py文件)，你可以将它命名为【test.py】。
+      - 接下来要该文件夹下新建一个 Python 文件(简称py文件)，你可以将它命名为【test.py】。
       - 在文件名后加上【.py】的后缀，文件就会自动默认为 Python 文件。
   - 图片: #新建py文件输入代码
       地址: https://res.pandateacher.com/IZH48ES91671005922839.png
