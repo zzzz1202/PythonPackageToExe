@@ -87,7 +87,7 @@ $schema: Dialog
            - |
              可能是网络超时了，可以尝试使用这条指令：
              ```python
-             pyinstaller -F test.py
+             pip install pyinstaller -i https://pypi.tuna.tsinghua.edu.cn/simple
              ```
            - 现在复制它，粘贴在**>**后面，并回车。
            - 运行后成功了吗？
