@@ -30,11 +30,12 @@ $schema: Dialog
       标题: 1. 安装编程环境
       等级: 2
   - 旁白: 搭建环境是跑代码项目的重要步骤。
+
   - 发言:
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是 Python 解释器和 VSCode 编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[**吴枫安装指引**](https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO)。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><font color=191970>吴枫安装指引</font></a>。
 
   - 大纲:
       标题: 2. 安装【pyinstaller】模块
