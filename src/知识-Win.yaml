@@ -67,11 +67,14 @@ $schema: Dialog
        - 名词: 查看
          解释: | #考虑根据查看情况更换话术
           模块相关知识只需了解即可
+
+
+
   - 发言:
       谁: 吴枫
       说:
       - |
-        *  [**pyinstaller**](https://readthedocs.org/projects/pyinstaller/downloads/pdf/stable/)
+        *  <a href="https://readthedocs.org/projects/pyinstaller/downloads/pdf/stable/"><font color=191970>pyinstaller</font></a>
       - 接下来的环节中，你需要创建一个用来打包的测试文件。
       - 首先在**桌面**单击右键，选择【新建文件夹】，并通过 VSCode 打开。
   - 图片: #新建文档通过code打开
