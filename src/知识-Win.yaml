@@ -35,7 +35,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是 Python 解释器和 VSCode 编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><font color=191970>吴枫安装指引</font></a>。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><strong><font color=0000FF>吴枫安装指引</strong></font></a>。
 
   - 大纲:
       标题: 2. 安装【pyinstaller】模块
@@ -74,7 +74,7 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-        *  <a href="https://readthedocs.org/projects/pyinstaller/downloads/pdf/stable/"><font color=191970>pyinstaller</font></a>
+        *  <a href="https://readthedocs.org/projects/pyinstaller/downloads/pdf/stable/"><strong><font color=0000FF>pyinstaller</strong></font></a>
       - 接下来的环节中，你需要创建一个用来打包的测试文件。
       - 首先在**桌面**单击右键，选择【新建文件夹】，并通过 VSCode 打开。
   - 图片: #新建文档通过code打开
