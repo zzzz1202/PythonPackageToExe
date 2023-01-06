@@ -1,7 +1,7 @@
 {
   "name": "Python 代码打包成 exe 程序",
   "description": "可以不用装python软件直接在windows系统上运行可执行程序",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "main",
   "input": "src",
   "output": "out",
