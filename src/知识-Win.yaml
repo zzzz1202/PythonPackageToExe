@@ -48,7 +48,7 @@ $schema: Dialog
       - |
         然后在终端输入安装命令：
         ```python
-        pip install pyinstaller
+        pip install pyinstaller -i https://pypi.tuna.tsinghua.edu.cn/simple
         ```
   - 图片: #【打开终端，输入模块安装指令】
       地址: https://res.pandateacher.com/P2QGYKPO1671005922871.png
