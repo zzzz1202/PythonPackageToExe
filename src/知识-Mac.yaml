@@ -53,7 +53,7 @@ $schema: Dialog
       - |
         然后在终端输入安装命令：
         ```python
-        pip3 install pyinstaller
+        pip3 install pyinstaller -i https://pypi.tuna.tsinghua.edu.cn/simple
         ```
   - 图片: #【打开终端，输入模块安装指令】
       地址: https://res.pandateacher.com/V6TP59OE1671019329971.png
