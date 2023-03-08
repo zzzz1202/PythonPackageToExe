@@ -92,8 +92,10 @@ $schema: Dialog
       - 我为你准备了一段代码，你可以将它粘贴并保存在【test.py】文件内，以保证程序完整。
       - |
         ```python
+        import time
         name=input('请输入你的名字：')
         print('原来你叫{}啊，请多指教！'.format(name))
+        time.sleep(1)
         ```
       - 注意，输入后一定要记得按【Ctrl+S】保存。
 
